@@ -223,15 +223,7 @@ terraform apply
 - **More aggressive cost optimization**: I was conservative with spot instances (50%), could start at 70-80% for non-critical services
 - **Network policies from Day 1**: If we had 2 DevOps engineers, I'd enable network policies immediately rather than deferring
 
-### How I Used AI for This Assignment
-- **Architecture brainstorming**: Discussed trade-offs between namespace vs. account isolation
-- **Terraform best practices**: Validated variable validation patterns and resource naming conventions
-- **Documentation structure**: Used AI to suggest README sections and troubleshooting guide format
-- **All core decisions and code structure**: My own analytical thinking and DevOps experience
-
-**Differentiation from LLM output**: The architecture decisions (account-per-tenant, specific resource quotas, 4-week prioritization) reflect my judgment on startup constraints. An LLM would likely suggest more complex solutions (multi-region from Day 1, full GitOps, extensive automation) that aren't pragmatic for a solo DevOps engineer.
-
-## Next Steps (If Hired)
+## Next Steps
 
 **Week 1**:
 1. Set up AWS Organization structure
@@ -261,10 +253,4 @@ terraform apply
 4. **Compliance audit timeline**: When is the next SOC 2 audit? Drives urgency for certain security controls.
 5. **Customer SLA expectations**: What uptime guarantees are in contracts? Affects DR strategy aggressiveness.
 
-## Contact
-
-Feel free to reach out with any questions about the design decisions or implementation details. I'm happy to walk through the code or discuss alternative approaches.
-
 ---
-
-**Thank you for the opportunity to work on this challenge!** I enjoyed thinking through the pragmatic trade-offs required to move fast while building a secure, scalable foundation for Workhelix's growth.

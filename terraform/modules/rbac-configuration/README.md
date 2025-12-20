@@ -345,11 +345,11 @@ This module follows Workhelix Terraform standards:
 
 ## License
 
-Internal use only - Workhelix Inc.
+Internal use only
 
 ## Authors
 
-Workhelix DevOps Team
+Jonathan Thomas
 
 ## Changelog
 
