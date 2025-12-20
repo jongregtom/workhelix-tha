@@ -1,6 +1,4 @@
-# Workhelix DevOps Take-Home Assignment Submission
-
-**Candidate**: Jonathan Thomas
+# Single-Tenant to Multi-Tenant Migration Plan
 
 ## Overview
 
